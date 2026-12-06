@@ -1,4 +1,4 @@
-# IFRS 9 LGD Modeling Framework via Advance Workout Approach
+# IFRS 9 LGD Models Framework via Advance Workout Approach
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/pandas-Data%20Analysis-purple?logo=pandas&style=for-the-badge)
